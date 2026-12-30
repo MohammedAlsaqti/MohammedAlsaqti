@@ -1,0 +1,48 @@
+name: Refresh profile signals
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - scripts/update-profile-metrics.py
+      - .github/workflows/refresh-profile.yml
+  schedule:
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile-signals
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Refresh public repository metrics
+        run: python3 scripts/update-profile-metrics.py
+
+      - name: Generate contribution animation
+        uses: Platane/snk@v3
+        with:
+          github_user_name: MohammedAlsaqti
+          outputs: |
+            assets/contribution-snake.svg?palette=github-light&color_snake=%233C8DFF
+            assets/contribution-snake-dark.svg?palette=github-dark&color_snake=%2388D8FF
+
+      - name: Commit refreshed visuals
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/contribution-snake.svg assets/contribution-snake-dark.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh profile signals"
+            git push
+          fi

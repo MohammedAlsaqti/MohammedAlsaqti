@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="500" viewBox="0 0 1440 500" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">SIGNAL / 01 — Mohammed Alsaqti</title>
+  <desc id="desc">A midnight-blue developer identity panel with a softly animated orbital monogram and terminal-inspired details.</desc>
+  <defs>
+    <linearGradient id="background" x1="80" y1="40" x2="1360" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B18"/>
+      <stop offset=".56" stop-color="#0A1023"/>
+      <stop offset="1" stop-color="#10132C"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientTransform="matrix(410 0 0 310 1100 232)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#425DFF" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#425DFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientTransform="matrix(300 0 0 245 888 354)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8859E8" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#8859E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGradient" x1="84" y1="120" x2="760" y2="245" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4F7FF"/>
+      <stop offset=".62" stop-color="#C4D8FF"/>
+      <stop offset="1" stop-color="#93C9FF"/>
+      <animate attributeName="x1" values="84;300;84" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="760;1010;760" dur="14s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="orbitGradient" x1="923" y1="107" x2="1258" y2="375" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7CDFFF" stop-opacity=".9"/>
+      <stop offset=".48" stop-color="#7383FF" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#B18BFF" stop-opacity=".56"/>
+    </linearGradient>
+    <linearGradient id="ruleGradient" x1="86" y1="0" x2="1354" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72D9FF" stop-opacity=".8"/>
+      <stop offset=".48" stop-color="#7788FF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#A17BFF" stop-opacity=".05"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#A8C1FF" stroke-opacity=".055"/>
+    </pattern>
+    <filter id="softGlow" x="0" y="0" width="1440" height="500" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+    <filter id="smallGlow" x="0" y="0" width="1440" height="500" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <clipPath id="panel">
+      <rect width="1440" height="500" rx="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="1440" height="500" fill="url(#background)"/>
+    <rect width="1440" height="500" fill="url(#blueGlow)"/>
+    <rect width="1440" height="500" fill="url(#violetGlow)"/>
+    <rect width="1440" height="500" fill="url(#grid)"/>
+    <ellipse cx="1125" cy="254" rx="210" ry="140" fill="#3F72FF" fill-opacity=".14" filter="url(#softGlow)"/>
+
+    <path d="M0 74H1440" stroke="url(#ruleGradient)" stroke-opacity=".58"/>
+    <path d="M0 426H1440" stroke="url(#ruleGradient)" stroke-opacity=".38"/>
+    <path d="M87 75V426" stroke="#A9C3FF" stroke-opacity=".1"/>
+    <path d="M1353 75V426" stroke="#A9C3FF" stroke-opacity=".1"/>
+
+    <text x="94" y="48" fill="#A8B8DD" font-family="Consolas, 'Courier New', monospace" font-size="13" letter-spacing="3.1">SIGNAL <tspan fill="#6277B1">/</tspan> 01</text>
+    <text x="1346" y="48" text-anchor="end" fill="#667596" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="2.2">PERSONAL SYSTEMS LOG</text>
+
+    <text x="94" y="163" fill="url(#nameGradient)" font-family="'Segoe UI', Arial, sans-serif" font-size="68" font-weight="620" letter-spacing="-2.8">Mohammed</text>
+    <text x="94" y="232" fill="#F1F4FF" font-family="'Segoe UI', Arial, sans-serif" font-size="68" font-weight="620" letter-spacing="-2.8">Alsaqti<tspan fill="#77D8FF">.</tspan></text>
+
+    <circle cx="98" cy="278" r="3.5" fill="#7DE0FF"/>
+    <circle cx="98" cy="278" r="8" fill="#7DE0FF" fill-opacity=".22" filter="url(#smallGlow)"/>
+    <text x="112" y="283" fill="#C2D2F0" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="1.2">SOFTWARE DEVELOPER <tspan fill="#6377A3">/</tspan> FULL-STACK DIRECTION</text>
+
+    <rect x="94" y="312" width="660" height="82" rx="8" fill="#080E1D" fill-opacity=".78" stroke="#8DAAFF" stroke-opacity=".2"/>
+    <path d="M94 338H754" stroke="#8DAAFF" stroke-opacity=".12"/>
+    <circle cx="114" cy="326" r="3" fill="#FF7E96" fill-opacity=".84"/>
+    <circle cx="127" cy="326" r="3" fill="#F4C96F" fill-opacity=".82"/>
+    <circle cx="140" cy="326" r="3" fill="#77D8AF" fill-opacity=".82"/>
+    <text x="160" y="330" fill="#7788A8" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.8">FOCUS.LOG</text>
+    <text x="116" y="365" fill="#81D8FF" font-family="Consolas, 'Courier New', monospace" font-size="13">$</text>
+    <text x="136" y="365" fill="#D7E2FF" font-family="Consolas, 'Courier New', monospace" font-size="13">from algorithms to applications</text>
+    <text x="407" y="365" fill="#7B8CAF" font-family="Consolas, 'Courier New', monospace" font-size="13">—</text>
+    <text x="425" y="365" fill="#A7B8DB" font-family="Consolas, 'Courier New', monospace" font-size="13">learn</text>
+    <text x="473" y="365" fill="#6C7D9E" font-family="Consolas, 'Courier New', monospace" font-size="13">→</text>
+    <text x="492" y="365" fill="#A7B8DB" font-family="Consolas, 'Courier New', monospace" font-size="13">build</text>
+    <text x="540" y="365" fill="#6C7D9E" font-family="Consolas, 'Courier New', monospace" font-size="13">→</text>
+    <text x="559" y="365" fill="#A7B8DB" font-family="Consolas, 'Courier New', monospace" font-size="13">refine</text>
+    <rect x="711" y="351" width="7" height="17" rx="1" fill="#80DFFF">
+      <animate attributeName="opacity" values=".95;.18;.95" dur="1.3s" repeatCount="indefinite"/>
+    </rect>
+
+    <g transform="translate(1090 246)">
+      <circle r="158" stroke="#9AAEFF" stroke-opacity=".09"/>
+      <circle r="132" stroke="#93ADFF" stroke-opacity=".16" stroke-dasharray="1 9"/>
+      <circle r="100" stroke="url(#orbitGradient)" stroke-opacity=".44"/>
+      <circle r="70" stroke="#B3C2FF" stroke-opacity=".18"/>
+      <ellipse rx="158" ry="57" transform="rotate(-29)" stroke="#9BB3FF" stroke-opacity=".2"/>
+      <ellipse rx="158" ry="57" transform="rotate(52)" stroke="#9BB3FF" stroke-opacity=".14"/>
+      <path d="M-98 0A98 98 0 0 1 94-27" stroke="url(#orbitGradient)" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="74 542">
+        <animate attributeName="stroke-dashoffset" values="0;-616" dur="19s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-128 0A128 128 0 0 0 73 105" stroke="#8D9AFF" stroke-opacity=".34" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="26 790">
+        <animate attributeName="stroke-dashoffset" values="0;816" dur="26s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="73" cy="-105" r="5" fill="#84E4FF"/>
+      <circle cx="73" cy="-105" r="13" fill="#84E4FF" fill-opacity=".35" filter="url(#smallGlow)"/>
+      <circle cx="-99" cy="70" r="3.5" fill="#BA9CFF"/>
+      <circle cx="119" cy="48" r="3.2" fill="#9FAEFF"/>
+      <circle r="48" fill="#101832" fill-opacity=".88" stroke="#A8C7FF" stroke-opacity=".33"/>
+      <text x="0" y="17" text-anchor="middle" fill="#EDF4FF" font-family="'Segoe UI', Arial, sans-serif" font-size="46" font-weight="300" letter-spacing="-3">MA</text>
+      <circle r="55" stroke="#7DDCFF" stroke-opacity=".13">
+        <animate attributeName="r" values="55;61;55" dur="5s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values=".16;.04;.16" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="2.5" fill="#F1F5FF"/>
+    </g>
+
+    <text x="94" y="457" fill="#7F91B4" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.8">C++ <tspan fill="#53658B">/</tspan> ALGORITHMS <tspan fill="#53658B">/</tspan> SOFTWARE</text>
+    <text x="1346" y="457" text-anchor="end" fill="#7F91B4" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="1.8">FROM FUNDAMENTALS FORWARD <tspan fill="#77D8FF">●</tspan></text>
+
+    <rect x="0" y="0" width="1440" height="500" fill="transparent" stroke="#C1D2FF" stroke-opacity=".16" stroke-width="1"/>
+  </g>
+</svg>

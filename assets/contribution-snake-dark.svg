@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="208" viewBox="0 0 1440 208" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Contribution field awaiting its first sync</title>
+  <desc id="desc">A quiet placeholder. GitHub Actions will replace it with a snake animation based on the actual public contribution graph after publication.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1440" y2="208" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D1B"/>
+      <stop offset="1" stop-color="#11152B"/>
+    </linearGradient>
+    <pattern id="cells" width="17" height="17" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="11" height="11" rx="2" fill="#879ACB" fill-opacity=".2"/>
+    </pattern>
+    <linearGradient id="fade" x1="220" y1="0" x2="1160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".28" stop-color="#FFFFFF" stop-opacity=".1"/>
+      <stop offset=".72" stop-color="#FFFFFF" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <mask id="fadeMask">
+      <rect width="1440" height="208" fill="url(#fade)"/>
+    </mask>
+  </defs>
+  <rect width="1440" height="208" rx="12" fill="url(#bg)"/>
+  <rect x="212" y="36" width="1016" height="136" fill="url(#cells)" mask="url(#fadeMask)"/>
+  <path d="M32 1H1408" stroke="#86B9FF" stroke-opacity=".65" stroke-width="2"/>
+  <rect x="1" y="1" width="1438" height="206" rx="11" stroke="#91A6E5" stroke-opacity=".2"/>
+  <rect x="557" y="72" width="326" height="60" rx="8" fill="#10182D" fill-opacity=".95" stroke="#879FDC" stroke-opacity=".45"/>
+  <circle cx="582" cy="102" r="4" fill="#83DFFF"/>
+  <text x="599" y="98" fill="#DCE7FF" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="1.7">CONTRIBUTION FIELD</text>
+  <text x="599" y="118" fill="#8899BA" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.1">AWAITING FIRST ACTION RUN</text>
+</svg>
