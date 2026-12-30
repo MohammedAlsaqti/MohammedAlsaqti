@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="276" viewBox="0 0 1440 276" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Bank Management System — record and transaction flow</title>
+  <desc id="desc">An original system map showing the actual learning-project flow: client records are stored in a text file, loaded for account lookup, then updated through deposit or withdrawal transactions.</desc>
+  <defs>
+    <linearGradient id="bg" x1="24" y1="4" x2="1410" y2="268" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090F1E"/>
+      <stop offset=".52" stop-color="#10182B"/>
+      <stop offset="1" stop-color="#17172E"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="32" y1="0" x2="1408" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#76DFFF" stop-opacity=".75"/>
+      <stop offset=".58" stop-color="#788FFF" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#B982FF" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="395" y1="131" x2="1080" y2="131" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#83E2FF"/>
+      <stop offset=".53" stop-color="#8797FF"/>
+      <stop offset="1" stop-color="#C190FF"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" stroke="#A6B7E0" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="276" rx="14" fill="url(#bg)"/>
+  <rect width="1440" height="276" rx="14" fill="url(#grid)"/>
+  <path d="M32 1H1408" stroke="url(#edge)" stroke-width="2"/>
+  <rect x=".5" y=".5" width="1439" height="275" rx="13.5" stroke="#98A9D5" stroke-opacity=".2"/>
+  <text x="48" y="43" fill="#A7B6D6" font-family="Consolas, 'Courier New', monospace" font-size="11" letter-spacing="2.3">SYSTEM MAP <tspan fill="#61739B">/</tspan> CLIENT RECORDS → ACCOUNT OPERATIONS</text>
+  <text x="1392" y="43" text-anchor="end" fill="#7485A9" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.4">C++ <tspan fill="#586C97">/</tspan> TEXT-FILE STORAGE</text>
+  <path d="M48 61H1392" stroke="#9DB0DF" stroke-opacity=".14"/>
+
+  <g>
+    <rect x="48" y="91" width="236" height="126" rx="10" fill="#0B1426" stroke="#85DFFF" stroke-opacity=".45"/>
+    <rect x="48" y="91" width="236" height="3" rx="1.5" fill="#7EDFFF" fill-opacity=".74"/>
+    <circle cx="73" cy="119" r="5" fill="#8BE5FF"/>
+    <text x="90" y="123" fill="#91A5C9" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.5">01 / CLIENTS</text>
+    <text x="70" y="158" fill="#EDF3FF" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600">Client records</text>
+    <text x="70" y="181" fill="#8FA0C2" font-family="Consolas, 'Courier New', monospace" font-size="10">add · find · update · delete</text>
+    <text x="70" y="199" fill="#64789F" font-family="Consolas, 'Courier New', monospace" font-size="9">ACCOUNT / NAME / PHONE / BALANCE</text>
+  </g>
+
+  <g>
+    <rect x="425" y="91" width="236" height="126" rx="10" fill="#0C1427" stroke="#8FA3FF" stroke-opacity=".42"/>
+    <rect x="425" y="91" width="236" height="3" rx="1.5" fill="#879AFF" fill-opacity=".74"/>
+    <circle cx="450" cy="119" r="5" fill="#9DAFFF"/>
+    <text x="467" y="123" fill="#91A5C9" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.5">02 / PERSISTENCE</text>
+    <text x="447" y="158" fill="#EDF3FF" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600">Text-file storage</text>
+    <text x="447" y="181" fill="#8FA0C2" font-family="Consolas, 'Courier New', monospace" font-size="10">records saved between runs</text>
+    <text x="447" y="199" fill="#64789F" font-family="Consolas, 'Courier New', monospace" font-size="9">FLAT FILE <tspan fill="#8597BF">/</tspan> LOAD &amp; SAVE</text>
+  </g>
+
+  <g>
+    <rect x="802" y="91" width="236" height="126" rx="10" fill="#10152A" stroke="#AA92FF" stroke-opacity=".43"/>
+    <rect x="802" y="91" width="236" height="3" rx="1.5" fill="#AA91FF" fill-opacity=".72"/>
+    <circle cx="827" cy="119" r="5" fill="#B79AFF"/>
+    <text x="844" y="123" fill="#91A5C9" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.5">03 / OPERATIONS</text>
+    <text x="824" y="158" fill="#EDF3FF" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600">Account transactions</text>
+    <text x="824" y="181" fill="#8FA0C2" font-family="Consolas, 'Courier New', monospace" font-size="10">deposit · withdraw</text>
+    <text x="824" y="199" fill="#64789F" font-family="Consolas, 'Courier New', monospace" font-size="9">BALANCE <tspan fill="#8597BF">/</tspan> TOTALS</text>
+  </g>
+
+  <g>
+    <rect x="1179" y="91" width="213" height="126" rx="10" fill="#111629" stroke="#BD91FF" stroke-opacity=".43"/>
+    <rect x="1179" y="91" width="213" height="3" rx="1.5" fill="#B989FF" fill-opacity=".74"/>
+    <circle cx="1204" cy="119" r="5" fill="#C197FF"/>
+    <text x="1221" y="123" fill="#91A5C9" font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="1.5">04 / SUMMARY</text>
+    <text x="1201" y="158" fill="#EDF3FF" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600">Balance views</text>
+    <text x="1201" y="181" fill="#8FA0C2" font-family="Consolas, 'Courier New', monospace" font-size="10">client · total</text>
+    <text x="1201" y="199" fill="#64789F" font-family="Consolas, 'Courier New', monospace" font-size="9">ACCOUNT <tspan fill="#8597BF">/</tspan> SYSTEM</text>
+  </g>
+
+  <g stroke="#AAB9E3" stroke-opacity=".42" stroke-width="1.2">
+    <path d="M284 155H425"/>
+    <path d="M661 155H802"/>
+    <path d="M1038 155H1179"/>
+  </g>
+  <g stroke="url(#flow)" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 18">
+    <path d="M284 155H425">
+      <animate attributeName="stroke-dashoffset" values="0;-52" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M661 155H802">
+      <animate attributeName="stroke-dashoffset" values="0;-52" dur="4.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1038 155H1179">
+      <animate attributeName="stroke-dashoffset" values="0;-52" dur="5.3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <circle cx="354" cy="155" r="4" fill="#8AE6FF">
+    <animate attributeName="cx" values="284;425;284" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="731" cy="155" r="4" fill="#9EAAFF">
+    <animate attributeName="cx" values="661;802;661" dur="4.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1108" cy="155" r="4" fill="#C19AFF">
+    <animate attributeName="cx" values="1038;1179;1038" dur="5.3s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="48" y="250" fill="#7384A7" font-family="Consolas, 'Courier New', monospace" font-size="9" letter-spacing="1.1">A COURSE PROJECT <tspan fill="#4F6289">/</tspan> BUILT TO PRACTICE PROGRAM STRUCTURE, COLLECTIONS, AND FILE I/O</text>
+  <text x="1392" y="250" text-anchor="end" fill="#7384A7" font-family="Consolas, 'Courier New', monospace" font-size="9" letter-spacing="1.1">PROJECT DETAIL ↗</text>
+</svg>
