@@ -73,7 +73,7 @@
   <code>05</code> STARS &nbsp;·&nbsp;
   <code>C++</code> LEADING LANGUAGE
 </p>
-<p align="center"><sub>PUBLIC REPOSITORIES &nbsp;·&nbsp; LAST SYNC 2026-12-30 UTC</sub></p>
+<p align="center"><sub>PUBLIC REPOSITORIES &nbsp;·&nbsp; LAST SYNC 2027-01-01 UTC</sub></p>
 <!-- PROFILE_METRICS_END -->
 
 <p align="center">
